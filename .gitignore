@@ -1,0 +1,11 @@
+# Arquivos Power BI
+*.pbix
+
+# Pasta DAX
+reports/powerbi/DAX/
+
+# Pasta arquitetura_em_camadas
+scripts/pq_m/arquitetura_em_camadas_pq/
+
+# Base de dados v2
+db_acomp_de_projetos_v2.xlsx
